@@ -1,0 +1,16 @@
+# .gitignore
+# Node / Vite
+node_modules/
+dist/
+.env
+.DS_Store
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
